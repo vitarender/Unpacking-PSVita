@@ -1,0 +1,10 @@
+work/
+build*/
+compat/bin/
+compat/obj/
+*.vpk
+*.velf
+*.elf
+eboot.bin
+__pycache__/
+

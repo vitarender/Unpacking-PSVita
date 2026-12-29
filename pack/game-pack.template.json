@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "name": "unpacking",
+  "game": {
+    "scripting": "mono",
+    "managed_dir": "Unpacking_Data/Managed"
+  },
+  "toolchain": {
+    "cecil": "${RADICAL_CECIL}"
+  },
+  "pass_sources": [
+    "UnpackingPlatformPass.cs"
+  ],
+  "vita": {
+    "title_id": "UNPK00001",
+    "title": "Unpacking",
+    "data": "ux0:data/unpacking/Data",
+    "platform": "WindowsPlayer",
+    "cg_programs": "../cg/cg-programs.txt",
+    "env": {
+      "RADICAL_VITA_PAD": "ds4",
+      "RADICAL_AUDIO_IGNORE_DISABLE": "1",
+      "RADICAL_OUT_DIR": "ux0:data/unpacking",
+      "RADICAL_SAVE_DIR": "ux0:data/unpacking/saves"
+    }
+  },
+  "assemblies": [
+    {
+      "name": "Assembly-CSharp",
+      "passes": ["UnpackingGamePass", "UnpackingCompatPass"],
+      "forbid": ["Ookii.Dialogs", "System.Windows.Forms", "Rewired_Windows"],
+      "forbid_native": ["user32"]
+    },
+    {
+      "name": "Assembly-CSharp-firstpass",
+      "passes": ["UnpackingPInvokeStubPass"],
+      "forbid_native": ["steam_api", "sdkencryptedappticket"]
+    },
+    {
+      "name": "AK.Wwise.Unity.API",
+      "passes": ["UnpackingPInvokeStubPass", "UnpackingWwiseBridgePass"],
+      "forbid_native": ["AkSoundEngine"]
+    },
+    {
+      "name": "AK.Wwise.Unity.API.WwiseTypes"
+    },
+    {
+      "name": "AK.Wwise.Unity.MonoBehaviour",
+      "passes": ["UnpackingPostProcessStubPass"]
+    },
+    {
+      "name": "AK.Wwise.Unity.Timeline"
+    },
+    {
+      "name": "Rewired_Core",
+      "passes": ["UnpackingCompatPass"]
+    },
+    {
+      "name": "Unity.TextMeshPro"
+    },
+    {
+      "name": "Unity.Postprocessing.Runtime",
+      "passes": ["UnpackingPostProcessStubPass"]
+    },
+    {
+      "name": "Unity.Timeline"
+    },
+    {
+      "name": "UnityEngine.UI"
+    },
+    {
+      "name": "UnpackingCompat"
+    }
+  ]
+}
