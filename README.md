@@ -6,7 +6,7 @@ Unofficial PlayStation Vita port of **Unpacking** (`UNPK00001`), built on the op
 
 ## Requirements
 
-- **Legally owned PC copy of Unpacking** (Steam, Unity `2019.4.41f1` Mono build). No commercial game files are included.
+- **Legally owned PC copy of Unpacking** (Steam Build `20252641`, Unity `2019.4.41f1` Mono build). No commercial game files are included.
 - **PS Vita / PS TV** running HENkaku / Ensō (3.60–3.65) or **Vita3K**.
 - **`libshacccg.suprx`** installed in `ur0:data/libshacccg.suprx`.
 - ~420 MiB free on `ux0:` for LZ4-compressed game data and converted Wwise Ogg audio.
